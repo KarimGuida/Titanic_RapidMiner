@@ -1,0 +1,21 @@
+# Windows / OS junk
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Python (if any)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Data (uncomment if you are NOT allowed to upload datasets)
+# *.csv
+# *.xlsx
